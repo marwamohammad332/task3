@@ -1,0 +1,36 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.services{
+text-align: center;
+margin-top: 40px;
+}
+.lastitem{
+    margin-right: 0 ;
+}
+.service{
+    float: left;
+    width: calc( ( 100% - 6px ) / 3) ;
+    padding: 10px 0;
+    border: 2px solid white;
+    margin-right: 2px ;
+}
+.clear{
+    clear: both;
+}
+img{
+    width: 100%;
+}
+
+p{
+    margin-top: 5px;
+    margin-bottom: 30px;
+}
+h3{
+    margin-top: 10px;
+}
+.mainpara{
+    margin-bottom: 40px;
+}
